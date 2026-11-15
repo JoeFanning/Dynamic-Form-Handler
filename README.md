@@ -23,7 +23,7 @@ A lightweight, backend application built to dynamically process, validate, and s
 
 ## 📦 Project Structure
 
-├── main.py          # FastAPI app initialization and route registration
+├── main.py          # FastAPI app initialization and route registration (serves as the central entry point and command center for your entire backend)
 
 ├── database.py      # SQLAlchemy engine, SessionLocal, and Base (connect your application to a database)
 
