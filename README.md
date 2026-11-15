@@ -25,7 +25,7 @@ A lightweight, backend application built to dynamically process, validate, and s
 
 ├── main.py          # FastAPI app initialization and route registration (serves as the central entry point and command center for your entire backend)
 
-├── database.py      # SQLAlchemy engine, SessionLocal, and Base (connect your application to a database)
+├── database.py      # SQLAlchemy(Python module), engine(object), SessionLocal(class), and Base(Base Class). database.py connects your application to a database
 
 ├── models.py        # SQLAlchemy database models (e.g., FormSubmission)
 
